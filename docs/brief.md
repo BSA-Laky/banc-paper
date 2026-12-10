@@ -1,4 +1,4 @@
-# Brief Station — 2026-12-10 04:31 (Paris)
+# Brief Station — 2026-12-10 19:49 (Paris)
 
 [station](station.html) · [dashboard crypto](index.html) · [réel](reel.html) · [exécution](execution.html) · [book](book.html) · [équipage](equipage.html)
 
@@ -11,35 +11,35 @@
 ## Statuts gate (GO-reel) — banc actif
 | Bot | Statut | n | esp | t | P&L $ | P&L/j | fwd |
 |---|---|---|---|---|---|---|---|
-| 10c_controle_cfd | GRIS | 2 | -22.1371 | -1.06 | -44.27 | -0.637 | 69.5 j |
-| 29_carry_neutre | ORANGE | 114 | 2.0186 | 1.19 | 230.13 | 1.688 | 136.3 j |
-| 29b_carry_neutre_large | ORANGE | 340 | 0.084 | 0.83 | 28.55 | 0.226 | 126.4 j |
-| 29c_carry_decale | ORANGE | 1140 | -0.0065 | -0.86 | -7.36 | -0.058 | 126.4 j |
-| 30_trend_following | ORANGE | 3 | -7.7712 | -1.54 | -23.31 | -0.341 | 68.4 j |
-| 30b_trend_executable | ORANGE | 2 | -12.4009 | -0.8 | -24.8 | -0.357 | 69.5 j |
-| 31_variance_premium | ORANGE | 2 | -6.6 | -0.44 | -13.2 | -0.355 | 37.2 j |
-| 32_carry_crossvenue | ORANGE | 166 | -0.0069 | -0.11 | -1.15 | -0.01 | 116.6 j |
+| 10c_controle_cfd | GRIS | 2 | -22.1371 | -1.06 | -44.27 | -0.632 | 70.1 j |
+| 29_carry_neutre | ORANGE | 114 | 2.0186 | 1.19 | 230.13 | 1.681 | 136.9 j |
+| 29b_carry_neutre_large | ORANGE | 340 | 0.084 | 0.83 | 28.55 | 0.225 | 127.1 j |
+| 29c_carry_decale | ORANGE | 1140 | -0.0065 | -0.86 | -7.36 | -0.058 | 127.0 j |
+| 30_trend_following | ORANGE | 3 | -7.7712 | -1.54 | -23.31 | -0.338 | 69.0 j |
+| 30b_trend_executable | ORANGE | 2 | -12.4009 | -0.8 | -24.8 | -0.354 | 70.1 j |
+| 31_variance_premium | ORANGE | 2 | -6.6 | -0.44 | -13.2 | -0.349 | 37.8 j |
+| 32_carry_crossvenue | ORANGE | 166 | -0.0069 | -0.11 | -1.15 | -0.01 | 117.3 j |
 
 ### 🛑 Bots arretes / tues (12) — retires du banc, statistiques figees
 | Bot | Statut | n | esp | t | P&L $ | P&L/j | fwd |
 |---|---|---|---|---|---|---|---|
-| 24_funding_multivenues | ROUGE | 171 | -0.5092 | -3.3 | -87.07 | -0.514 | 169.4 j |
-| 25_convergence_basis | ROUGE | 546 | -0.2221 | -3.4 | -121.24 | -0.888 | 136.6 j |
-| 27a_rev_premium | ROUGE | 134 | -0.4604 | -0.26 | -61.7 | -0.364 | 169.3 j |
-| 27b_rev_move | ROUGE | 205 | 0.5593 | 0.55 | 114.65 | 0.679 | 168.9 j |
-| 27c_mom_move | ROUGE | 205 | -0.6993 | -0.69 | -143.35 | -0.849 | 168.9 j |
-| 27d_rev_move_stop | ROUGE | 361 | -0.4723 | -0.76 | -170.49 | -1.044 | 163.3 j |
-| 27e_arbitre | ROUGE | 30 | -1.0046 | -0.4 | -30.14 | -0.189 | 159.5 j |
-| 27f10_selecteur | ROUGE | 175 | -0.0665 | -0.09 | -11.64 | -0.073 | 158.5 j |
-| 27f_selecteur | ROUGE | 71 | 0.1566 | 0.08 | 11.12 | 0.07 | 158.5 j |
-| 27g10_selecteur | ROUGE | 41 | 0.3552 | 0.17 | 14.56 | 0.097 | 150.7 j |
-| 28_carry_hold | ROUGE | 31 | -0.0412 | -0.01 | -1.28 | -0.009 | 136.3 j |
-| rd_h2 | ROUGE | 133 | -0.0081 | -0.02 | -1.08 | -0.008 | 136.6 j |
+| 24_funding_multivenues | ROUGE | 171 | -0.5092 | -3.3 | -87.07 | -0.512 | 170.0 j |
+| 25_convergence_basis | ROUGE | 546 | -0.2221 | -3.4 | -121.24 | -0.883 | 137.3 j |
+| 27a_rev_premium | ROUGE | 134 | -0.4604 | -0.26 | -61.7 | -0.363 | 169.9 j |
+| 27b_rev_move | ROUGE | 205 | 0.5593 | 0.55 | 114.65 | 0.676 | 169.5 j |
+| 27c_mom_move | ROUGE | 205 | -0.6993 | -0.69 | -143.35 | -0.846 | 169.5 j |
+| 27d_rev_move_stop | ROUGE | 361 | -0.4723 | -0.76 | -170.49 | -1.04 | 163.9 j |
+| 27e_arbitre | ROUGE | 30 | -1.0046 | -0.4 | -30.14 | -0.188 | 160.1 j |
+| 27f10_selecteur | ROUGE | 175 | -0.0665 | -0.09 | -11.64 | -0.073 | 159.1 j |
+| 27f_selecteur | ROUGE | 71 | 0.1566 | 0.08 | 11.12 | 0.07 | 159.1 j |
+| 27g10_selecteur | ROUGE | 41 | 0.3552 | 0.17 | 14.56 | 0.096 | 151.4 j |
+| 28_carry_hold | ROUGE | 31 | -0.0412 | -0.01 | -1.28 | -0.009 | 136.9 j |
+| rd_h2 | ROUGE | 133 | -0.0081 | -0.02 | -1.08 | -0.008 | 137.2 j |
 
 **P&L paper cumule (hors temoin, morts inclus)** : -343.07 $
 
-**BTC** 49080 $ — ret 1j -2.64% · 7j -7.13% · 30j -33.47%
-**Moves 24h ≥ 20 %** : ZETA -47.3%, PONS +27.0%, CASHCAT +22.4%
+**BTC** 47381 $ — ret 1j -6.01% · 7j -10.35% · 30j -35.77%
+**Moves 24h ≥ 20 %** : UMA +35.7%
 **Calibration arbitre (J+7)** : {"tendance": {"n": 20, "taux_correct": 0.45, "brier_moyen": 0.27}}
 **Autofinancement** : couts API 18.73 $ (releve 2026-07-26) · revenus reels 0 EUR / cible 35.0 EUR (reste 35.0 EUR)
 
