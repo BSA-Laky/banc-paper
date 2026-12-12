@@ -1,5 +1,5 @@
 {
- "ts": "2026-12-11T08:22:51.618010+00:00",
+ "ts": "2026-12-12T01:48:03.040662+00:00",
  "_lire_ceci": "Fichier ecrit UNIQUEMENT par garde_reel.py. docs/reel.json et docs/go_reel.json sont regeneres par la station toutes les 15 min et perdent ces corrections : ne pas s'y fier pour le P&L reel.",
  "pnl_compte_reel": -35.21,
  "equity": 0.0,
@@ -83,23 +83,23 @@
    "raisons": []
   },
   "29b_carry_neutre_large": {
-   "n_jambes": 340,
+   "n_jambes": 360,
    "funding": {
-    "moyenne_pct": 0.40629,
-    "t": 3.54
+    "moyenne_pct": 0.4528,
+    "t": 4.0
    },
    "prix": {
-    "moyenne_pct": 0.19547,
-    "t": 0.21,
+    "moyenne_pct": 0.04505,
+    "t": 0.05,
     "ic95_pct": [
-     -1.64229,
-     2.03323
+     -1.73293,
+     1.82303
     ]
    },
    "frais": {
     "moyenne_pct": 0.09
    },
-   "esperance_nette_pct": 0.31629,
+   "esperance_nette_pct": 0.3628,
    "ecart_neutralite": 0.0,
    "verdict": "VERT_DECOMPOSITION",
    "raisons": []
@@ -131,8 +131,8 @@
  },
  "alertes": [
   "LEDGER REEL FAUX de +45.87 $ : le journal d'execution totalise +10.66 $ sur 12 fermeture(s), le compte Hyperliquid est a -35.21 $ (seuil 2.00 $). Des fermetures hors executeur ne sont pas journalisees. La verite affichee est etat/reel_hl.json ; le journal reste une estimation.",
-  "EXECUTEUR REEL MUET : derniere reconciliation HL il y a 14 h. L'executeur ne tourne plus (secret, verrou live, ou exception silencieuse) -- le livre reel n'est plus surveille.",
-  "ARGENT REEL NON JUSTIFIE : 28_carry_hold est en mainnet avec statut ROUGE (n=31, t=-0.01, forward=136.9 j) -- raisons : n 31 < n_go 100 ; t -0.01 < 2. Decomposition : EN COURS. Aucun critere chiffre du projet n'autorise ce capital engage."
+  "EXECUTEUR REEL MUET : derniere reconciliation HL il y a 15 h. L'executeur ne tourne plus (secret, verrou live, ou exception silencieuse) -- le livre reel n'est plus surveille.",
+  "ARGENT REEL NON JUSTIFIE : 28_carry_hold est en mainnet avec statut ROUGE (n=31, t=-0.01, forward=137.6 j) -- raisons : n 31 < n_go 100 ; t -0.01 < 2. Decomposition : EN COURS. Aucun critere chiffre du projet n'autorise ce capital engage."
  ],
  "avertissements": [
   "STATION EN MODE ECONOMIE : agents IA (Arbitre, Superviseur, Veilleur, avis par piece) dormants faute de credit API depuis le 2026-08-02. Le banc deterministe tourne normalement. Ce n'est PAS une panne."
