@@ -1,15 +1,15 @@
 {
- "ts": "2026-12-15T23:43:49.068516+00:00",
+ "ts": "2026-12-16T11:54:07.266870+00:00",
  "rappel": "Criteres chiffres seulement. Le feu vert REEL reste humain : capital >= plancher (3-10 k EUR), courtier IBKR, risque defini (spreads) pour la variance, et jamais sans VERT stable.",
  "banc_suspect": true,
  "temoins": {
   "10_controle_aleatoire": {
-   "n": 9246,
-   "t_stat": -3.98,
+   "n": 9247,
+   "t_stat": -3.97,
    "derive_attendue": 0.02,
-   "t_corrige": -2.06,
+   "t_corrige": -2.05,
    "sain": false,
-   "lecture": "t brut -3.98 dont -1.92 de spread par construction -> t corrige -2.06 (SUSPECT)"
+   "lecture": "t brut -3.97 dont -1.92 de spread par construction -> t corrige -2.05 (SUSPECT)"
   },
   "10b_controle_book": {
    "n": 3,
@@ -26,20 +26,17 @@
    "esperance": -22.1371,
    "t_stat": -1.06,
    "mdd_live": 44.27,
-   "jours_forward": 75.3,
+   "jours_forward": 75.8,
    "verdict_banc": "echantillon trop faible -- continuer",
    "decrochage": false,
-   "raisons": [
-    "n 2 < n_go 100",
-    "t -1.06 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -44.27,
-   "pnl_par_jour": -0.588,
+   "pnl_par_jour": -0.584,
    "trop_beau_audite": null,
    "statut": "GRIS",
-   "expo_moyenne_usd": 26.6,
+   "expo_moyenne_usd": 26.4,
    "rendement_j_pct": -2.214
   },
   "24_funding_multivenues": {
@@ -47,21 +44,19 @@
    "esperance": -0.5092,
    "t_stat": -3.3,
    "mdd_live": 104.31,
-   "jours_forward": 175.2,
+   "jours_forward": 175.7,
    "verdict_banc": "perdant de facon SIGNIFICATIVE",
    "decrochage": false,
-   "raisons": [
-    "t -3.30 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -87.07,
-   "pnl_par_jour": -0.497,
+   "pnl_par_jour": -0.496,
    "trop_beau_audite": null,
    "esp_glissante_20": -1.1874,
    "borne_decrochage": -1.4108,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 441.0,
+   "expo_moyenne_usd": 439.8,
    "rendement_j_pct": -0.113
   },
   "25_convergence_basis": {
@@ -69,21 +64,19 @@
    "esperance": -0.2221,
    "t_stat": -3.4,
    "mdd_live": 138.62,
-   "jours_forward": 142.5,
+   "jours_forward": 143.0,
    "verdict_banc": "perdant de facon SIGNIFICATIVE",
    "decrochage": false,
-   "raisons": [
-    "t -3.40 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -121.24,
-   "pnl_par_jour": -0.851,
+   "pnl_par_jour": -0.848,
    "trop_beau_audite": null,
    "esp_glissante_20": -0.2396,
    "borne_decrochage": -0.9055,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 153.2,
+   "expo_moyenne_usd": 152.7,
    "rendement_j_pct": -0.555
   },
   "27a_rev_premium": {
@@ -91,21 +84,19 @@
    "esperance": -0.4604,
    "t_stat": -0.26,
    "mdd_live": 248.85,
-   "jours_forward": 175.1,
+   "jours_forward": 175.6,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "t -0.26 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -61.7,
-   "pnl_par_jour": -0.352,
+   "pnl_par_jour": -0.351,
    "trop_beau_audite": null,
    "esp_glissante_20": -5.5779,
    "borne_decrochage": -9.6141,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 76.5,
+   "expo_moyenne_usd": 76.3,
    "rendement_j_pct": -0.46
   },
   "27b_rev_move": {
@@ -113,21 +104,19 @@
    "esperance": 0.5593,
    "t_stat": 0.55,
    "mdd_live": 378.59,
-   "jours_forward": 174.7,
+   "jours_forward": 175.3,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "t 0.55 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": 114.65,
-   "pnl_par_jour": 0.656,
+   "pnl_par_jour": 0.654,
    "trop_beau_audite": null,
    "esp_glissante_20": 1.5773,
    "borne_decrochage": -5.9191,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 117.3,
+   "expo_moyenne_usd": 117.0,
    "rendement_j_pct": 0.559
   },
   "27c_mom_move": {
@@ -135,43 +124,39 @@
    "esperance": -0.6993,
    "t_stat": -0.69,
    "mdd_live": 288.19,
-   "jours_forward": 174.7,
+   "jours_forward": 175.3,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "t -0.69 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -143.35,
-   "pnl_par_jour": -0.821,
+   "pnl_par_jour": -0.818,
    "trop_beau_audite": null,
    "esp_glissante_20": -1.7173,
    "borne_decrochage": -7.1776,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 117.3,
-   "rendement_j_pct": -0.7
+   "expo_moyenne_usd": 117.0,
+   "rendement_j_pct": -0.699
   },
   "27d_rev_move_stop": {
    "n": 361,
    "esperance": -0.4723,
    "t_stat": -0.76,
    "mdd_live": 759.26,
-   "jours_forward": 169.1,
+   "jours_forward": 169.6,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "t -0.76 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -170.49,
-   "pnl_par_jour": -1.008,
+   "pnl_par_jour": -1.005,
    "trop_beau_audite": null,
    "esp_glissante_20": 0.5974,
    "borne_decrochage": -5.7808,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 213.5,
+   "expo_moyenne_usd": 212.8,
    "rendement_j_pct": -0.472
   },
   "27e_arbitre": {
@@ -179,13 +164,10 @@
    "esperance": -1.0046,
    "t_stat": -0.4,
    "mdd_live": 63.61,
-   "jours_forward": 165.3,
+   "jours_forward": 165.8,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "n 30 < n_go 50",
-    "t -0.40 < 2"
-   ],
+   "raisons": [],
    "avertissements": [
     "REGLE 15/07 : Delta<0 vs 27b a n>=30 -- KILL RECOMMANDE (prior negatif confirme)"
    ],
@@ -197,14 +179,14 @@
    "borne_decrochage": -7.2096,
    "statut": "ROUGE",
    "expo_moyenne_usd": 18.1,
-   "rendement_j_pct": -1.003,
+   "rendement_j_pct": -1.006,
    "ab": {
     "contre": "27b_rev_move",
     "delta_esperance": -1.5639,
     "t_welch": -0.57,
-    "delta_rendement_j_pct": -0.7064,
+    "delta_rendement_j_pct": -0.7044,
     "t_welch_jour": -0.26,
-    "jours_compares": 165
+    "jours_compares": 166
    }
   },
   "27f10_selecteur": {
@@ -212,12 +194,10 @@
    "esperance": -0.0665,
    "t_stat": -0.09,
    "mdd_live": 129.9,
-   "jours_forward": 164.3,
+   "jours_forward": 164.8,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": true,
-   "raisons": [
-    "t -0.09 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -11.64,
@@ -226,7 +206,7 @@
    "esp_glissante_20": -4.7845,
    "borne_decrochage": -4.6086,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 106.5,
+   "expo_moyenne_usd": 106.2,
    "rendement_j_pct": -0.067
   },
   "27f_selecteur": {
@@ -234,36 +214,30 @@
    "esperance": 0.1566,
    "t_stat": 0.08,
    "mdd_live": 192.66,
-   "jours_forward": 164.3,
+   "jours_forward": 164.8,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "n 71 < n_go 100",
-    "t 0.08 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": 11.12,
-   "pnl_par_jour": 0.068,
+   "pnl_par_jour": 0.067,
    "trop_beau_audite": null,
    "esp_glissante_20": 2.2974,
    "borne_decrochage": -7.3816,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 43.2,
-   "rendement_j_pct": 0.157
+   "expo_moyenne_usd": 43.1,
+   "rendement_j_pct": 0.156
   },
   "27g10_selecteur": {
    "n": 41,
    "esperance": 0.3552,
    "t_stat": 0.17,
    "mdd_live": 69.69,
-   "jours_forward": 156.6,
+   "jours_forward": 157.1,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "n 41 < n_go 100",
-    "t 0.17 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": 14.56,
@@ -272,21 +246,18 @@
    "esp_glissante_20": -0.195,
    "borne_decrochage": -5.745,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 26.2,
-   "rendement_j_pct": 0.355
+   "expo_moyenne_usd": 26.1,
+   "rendement_j_pct": 0.356
   },
   "28_carry_hold": {
    "n": 31,
    "esperance": -0.0412,
    "t_stat": -0.01,
    "mdd_live": 90.29,
-   "jours_forward": 142.1,
+   "jours_forward": 142.6,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": true,
-   "raisons": [
-    "n 31 < n_go 100",
-    "t -0.01 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": 1.26,
    "pnl_cumule": -1.28,
@@ -295,7 +266,7 @@
    "esp_glissante_20": -0.406,
    "borne_decrochage": 0.6607,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 38.0,
+   "expo_moyenne_usd": 37.8,
    "rendement_j_pct": -0.024
   },
   "29_carry_neutre": {
@@ -303,7 +274,7 @@
    "esperance": 1.8842,
    "t_stat": 1.17,
    "mdd_live": 50.49,
-   "jours_forward": 142.1,
+   "jours_forward": 142.6,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
    "raisons": [
@@ -312,20 +283,20 @@
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": 226.11,
-   "pnl_par_jour": 1.591,
+   "pnl_par_jour": 1.586,
    "trop_beau_audite": null,
    "esp_glissante_20": -0.0836,
    "borne_decrochage": -6.0337,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 125.2,
-   "rendement_j_pct": 1.271
+   "expo_moyenne_usd": 124.7,
+   "rendement_j_pct": 1.272
   },
   "29b_carry_neutre_large": {
    "n": 360,
    "esperance": 0.078,
    "t_stat": 0.82,
    "mdd_live": 15.75,
-   "jours_forward": 132.3,
+   "jours_forward": 132.8,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
    "raisons": [
@@ -334,20 +305,20 @@
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": 28.07,
-   "pnl_par_jour": 0.212,
+   "pnl_par_jour": 0.211,
    "trop_beau_audite": null,
    "esp_glissante_20": -0.0239,
    "borne_decrochage": -0.7291,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 82.5,
+   "expo_moyenne_usd": 82.2,
    "rendement_j_pct": 0.257
   },
   "29c_carry_decale": {
-   "n": 1180,
-   "esperance": -0.0066,
-   "t_stat": -0.92,
+   "n": 1200,
+   "esperance": -0.0068,
+   "t_stat": -0.95,
    "mdd_live": 11.85,
-   "jours_forward": 132.2,
+   "jours_forward": 132.7,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
    "raisons": [
@@ -355,35 +326,35 @@
    ],
    "avertissements": [],
    "mu_ref": null,
-   "pnl_cumule": -7.83,
-   "pnl_par_jour": -0.059,
+   "pnl_cumule": -8.13,
+   "pnl_par_jour": -0.061,
    "trop_beau_audite": null,
-   "esp_glissante_20": -0.0218,
-   "borne_decrochage": -0.1179,
+   "esp_glissante_20": -0.015,
+   "borne_decrochage": -0.1172,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 40.1,
-   "rendement_j_pct": -0.147
+   "expo_moyenne_usd": 40.4,
+   "rendement_j_pct": -0.151
   },
   "30_trend_following": {
    "n": 3,
    "esperance": -7.7712,
    "t_stat": -1.54,
    "mdd_live": 25.05,
-   "jours_forward": 74.2,
+   "jours_forward": 74.7,
    "verdict_banc": "echantillon trop faible -- continuer",
    "decrochage": false,
    "raisons": [
     "n 3 < n_go 4",
     "t < 2",
-    "forward 74 j < 120 j"
+    "forward 75 j < 120 j"
    ],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -23.31,
-   "pnl_par_jour": -0.314,
+   "pnl_par_jour": -0.312,
    "trop_beau_audite": null,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 40.4,
+   "expo_moyenne_usd": 40.2,
    "rendement_j_pct": -0.777
   },
   "30b_trend_executable": {
@@ -391,29 +362,29 @@
    "esperance": -12.4009,
    "t_stat": -0.8,
    "mdd_live": 27.98,
-   "jours_forward": 75.3,
+   "jours_forward": 75.8,
    "verdict_banc": "echantillon trop faible -- continuer",
    "decrochage": false,
    "raisons": [
     "n 2 < n_go 24",
     "t < 2",
-    "forward 75 j < 120 j"
+    "forward 76 j < 120 j"
    ],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -24.8,
-   "pnl_par_jour": -0.329,
+   "pnl_par_jour": -0.327,
    "trop_beau_audite": null,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 26.6,
-   "rendement_j_pct": -1.239,
+   "expo_moyenne_usd": 26.4,
+   "rendement_j_pct": -1.24,
    "ab": {
     "contre": "10c_controle_cfd",
     "delta_esperance": 9.7362,
     "t_welch": 0.37,
-    "delta_rendement_j_pct": 0.9778,
+    "delta_rendement_j_pct": 0.9714,
     "t_welch_jour": 0.38,
-    "jours_compares": 75
+    "jours_compares": 76
    }
   },
   "31_variance_premium": {
@@ -421,29 +392,29 @@
    "esperance": -6.6,
    "t_stat": -0.44,
    "mdd_live": 21.45,
-   "jours_forward": 43.0,
+   "jours_forward": 43.6,
    "verdict_banc": "echantillon trop faible -- continuer",
    "decrochage": false,
    "raisons": [
     "n 2 < n_go 4",
     "t < 2",
-    "forward 43 j < 120 j"
+    "forward 44 j < 120 j"
    ],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -13.2,
-   "pnl_par_jour": -0.307,
+   "pnl_par_jour": -0.303,
    "trop_beau_audite": null,
    "statut": "ORANGE",
-   "expo_moyenne_usd": 46.5,
-   "rendement_j_pct": -0.661
+   "expo_moyenne_usd": 45.9,
+   "rendement_j_pct": -0.66
   },
   "32_carry_crossvenue": {
    "n": 178,
    "esperance": -0.0063,
    "t_stat": -0.1,
    "mdd_live": 6.58,
-   "jours_forward": 122.5,
+   "jours_forward": 123.0,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
    "raisons": [
@@ -458,7 +429,7 @@
    "borne_decrochage": -0.37,
    "statut": "ORANGE",
    "non_executable": "aucun compte Nado ; audit securite Nado non confirme ; min_size Nado 100 $/ordre",
-   "expo_moyenne_usd": 34.5,
+   "expo_moyenne_usd": 34.4,
    "rendement_j_pct": -0.026
   },
   "rd_h2": {
@@ -466,12 +437,10 @@
    "esperance": -0.0081,
    "t_stat": -0.02,
    "mdd_live": 40.74,
-   "jours_forward": 142.4,
+   "jours_forward": 142.9,
    "verdict_banc": "indistinguable du hasard",
    "decrochage": false,
-   "raisons": [
-    "t -0.02 < 2"
-   ],
+   "raisons": [],
    "avertissements": [],
    "mu_ref": null,
    "pnl_cumule": -1.08,
@@ -480,18 +449,13 @@
    "esp_glissante_20": -1.459,
    "borne_decrochage": -1.7645,
    "statut": "ROUGE",
-   "expo_moyenne_usd": 93.4,
+   "expo_moyenne_usd": 93.1,
    "rendement_j_pct": -0.009
   }
  },
- "alertes": [
-  "ARGENT REEL NON JUSTIFIE : 28_carry_hold est en mainnet avec statut ROUGE (n=31, t=-0.01, forward=142.1 j) -- raisons : n 31 < n_go 100 ; t -0.01 < 2. Decomposition : EN COURS. Aucun critere chiffre du projet n'autorise ce capital engage.",
-  "LEDGER REEL FAUX de +45.87 $ : le journal d'execution totalise +10.66 $ sur 12 fermeture(s), le compte Hyperliquid est a -35.21 $ (seuil 2.00 $). Des fermetures hors executeur ne sont pas journalisees. La verite affichee est etat/reel_hl.json ; le journal reste une estimation."
- ],
+ "alertes": [],
  "avertissements": [
-  "27e_arbitre: REGLE 15/07 : Delta<0 vs 27b a n>=30 -- KILL RECOMMANDE (prior negatif confirme)",
-  "EXECUTEUR REEL SILENCIEUX : aucun ordre depuis 3343 h alors que le paper tient 28_carry_hold=ACE,CASHCAT,CC,FARTCOIN,ICP,KAITO,XMR,ZRO. L'executeur tourne (reconciliation il y a 4 h) : ce sont les filtres reels (seuil funding 0.0001 vs paper, fraicheur 4 h) qui bloquent. Le livre reel n'est donc PAS un miroir du paper.",
-  "STATION EN MODE ECONOMIE : agents IA (Arbitre, Superviseur, Veilleur, avis par piece) dormants faute de credit API depuis le 2026-08-02. Le banc deterministe tourne normalement. Ce n'est PAS une panne."
+  "27e_arbitre: REGLE 15/07 : Delta<0 vs 27b a n>=30 -- KILL RECOMMANDE (prior negatif confirme)"
  ],
  "calibration_arbitre": {
   "tendance": {
@@ -576,138 +540,5 @@
  },
  "reels": [],
  "reel_suspendu": true,
- "reel_motif": "Retrait des fonds par le Commandant, duree indeterminee. Equity mainnet a 0, aucune position ouverte : sortie propre. Sans ce kill-switch, executeur_reel.py tenterait des ordres sur un compte vide et remplirait reel_trades.csv de REJET a chaque passe.",
- "decomposition": {
-  "25_convergence_basis": {
-   "n_jambes": 210,
-   "funding": {
-    "moyenne_pct": 0.02184,
-    "t": 2.84
-   },
-   "prix": {
-    "moyenne_pct": -0.34396,
-    "t": -3.02,
-    "ic95_pct": [
-     -0.56745,
-     -0.12047
-    ]
-   },
-   "frais": {
-    "moyenne_pct": 0.09
-   },
-   "esperance_nette_pct": -0.06816,
-   "ecart_neutralite": 0.0,
-   "verdict": "EN COURS",
-   "raisons": [
-    "prix t -3.02 : IC95 [-0.0057 ; -0.0012] ne contient pas 0 -> directionnel deguise",
-    "E[funding] 0.00022 <= E[frais] 0.00090"
-   ]
-  },
-  "28_carry_hold": {
-   "n_jambes": 28,
-   "funding": {
-    "moyenne_pct": 0.86077,
-    "t": 2.72
-   },
-   "prix": {
-    "moyenne_pct": -1.53492,
-    "t": -0.31,
-    "ic95_pct": [
-     -11.25431,
-     8.18446
-    ]
-   },
-   "frais": {
-    "moyenne_pct": 0.09
-   },
-   "esperance_nette_pct": 0.77077,
-   "ecart_neutralite": 0.25,
-   "verdict": "EN COURS",
-   "raisons": [
-    "ecart de neutralite 0.25 > 0.10 (livre nu)"
-   ]
-  },
-  "29_carry_neutre": {
-   "n_jambes": 120,
-   "funding": {
-    "moyenne_pct": 1.42222,
-    "t": 3.93
-   },
-   "prix": {
-    "moyenne_pct": -2.34612,
-    "t": -1.13,
-    "ic95_pct": [
-     -6.42969,
-     1.73745
-    ]
-   },
-   "frais": {
-    "moyenne_pct": 0.09
-   },
-   "esperance_nette_pct": 1.33222,
-   "ecart_neutralite": 0.0,
-   "verdict": "VERT_DECOMPOSITION",
-   "raisons": []
-  },
-  "29b_carry_neutre_large": {
-   "n_jambes": 360,
-   "funding": {
-    "moyenne_pct": 0.4528,
-    "t": 4.0
-   },
-   "prix": {
-    "moyenne_pct": 0.04505,
-    "t": 0.05,
-    "ic95_pct": [
-     -1.73293,
-     1.82303
-    ]
-   },
-   "frais": {
-    "moyenne_pct": 0.09
-   },
-   "esperance_nette_pct": 0.3628,
-   "ecart_neutralite": 0.0,
-   "verdict": "VERT_DECOMPOSITION",
-   "raisons": []
-  },
-  "32_carry_crossvenue": {
-   "n_jambes": 178,
-   "funding": {
-    "moyenne_pct": 0.06499,
-    "t": 2.27
-   },
-   "prix": {
-    "moyenne_pct": -0.1409,
-    "t": -0.13,
-    "ic95_pct": [
-     -2.23284,
-     1.95105
-    ]
-   },
-   "frais": {
-    "moyenne_pct": 0.09
-   },
-   "esperance_nette_pct": -0.02501,
-   "ecart_neutralite": 0.0,
-   "verdict": "EN COURS",
-   "raisons": [
-    "E[funding] 0.00065 <= E[frais] 0.00090"
-   ]
-  }
- },
- "mode_station": "attente_recharge_api",
- "garde_reel": {
-  "ts": "2026-12-16T03:52:22.106345+00:00",
-  "mode_station": "attente_recharge_api",
-  "composantes_ajoutees": 6,
-  "n_alertes": 2,
-  "n_avertissements": 2,
-  "criteres": {
-   "t_funding_min": 2.0,
-   "t_prix_max": 1.96,
-   "neutralite_max": 0.1,
-   "n_min": 20
-  }
- }
+ "reel_motif": "Retrait des fonds par le Commandant, duree indeterminee. Equity mainnet a 0, aucune position ouverte : sortie propre. Sans ce kill-switch, executeur_reel.py tenterait des ordres sur un compte vide et remplirait reel_trades.csv de REJET a chaque passe."
 }
