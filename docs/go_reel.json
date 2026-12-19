@@ -491,6 +491,7 @@
  "avertissements": [
   "27e_arbitre: REGLE 15/07 : Delta<0 vs 27b a n>=30 -- KILL RECOMMANDE (prior negatif confirme)",
   "EXECUTEUR REEL SILENCIEUX : aucun ordre depuis 3412 h alors que le paper tient 28_carry_hold=ACE,CASHCAT,CC,FARTCOIN,ICP,KAITO,XMR,ZRO. L'executeur tourne (reconciliation il y a 0 h) : ce sont les filtres reels (seuil funding 0.0001 vs paper, fraicheur 4 h) qui bloquent. Le livre reel n'est donc PAS un miroir du paper.",
+  "EXECUTEUR REEL SILENCIEUX : aucun ordre depuis 3418 h alors que le paper tient 28_carry_hold=ACE,CASHCAT,CC,FARTCOIN,ICP,KAITO,XMR,ZRO. L'executeur tourne (reconciliation il y a 6 h) : ce sont les filtres reels (seuil funding 0.0001 vs paper, fraicheur 4 h) qui bloquent. Le livre reel n'est donc PAS un miroir du paper.",
   "STATION EN MODE ECONOMIE : agents IA (Arbitre, Superviseur, Veilleur, avis par piece) dormants faute de credit API depuis le 2026-08-02. Le banc deterministe tourne normalement. Ce n'est PAS une panne."
  ],
  "calibration_arbitre": {
@@ -650,23 +651,23 @@
    "raisons": []
   },
   "29b_carry_neutre_large": {
-   "n_jambes": 360,
+   "n_jambes": 380,
    "funding": {
-    "moyenne_pct": 0.4528,
-    "t": 4.0
+    "moyenne_pct": 0.44296,
+    "t": 4.13
    },
    "prix": {
-    "moyenne_pct": 0.04505,
-    "t": 0.05,
+    "moyenne_pct": 0.03347,
+    "t": 0.04,
     "ic95_pct": [
-     -1.73293,
-     1.82303
+     -1.66084,
+     1.72777
     ]
    },
    "frais": {
     "moyenne_pct": 0.09
    },
-   "esperance_nette_pct": 0.3628,
+   "esperance_nette_pct": 0.35296,
    "ecart_neutralite": 0.0,
    "verdict": "VERT_DECOMPOSITION",
    "raisons": []
@@ -698,9 +699,9 @@
  },
  "mode_station": "attente_recharge_api",
  "garde_reel": {
-  "ts": "2026-12-19T01:04:29.900676+00:00",
+  "ts": "2026-12-19T06:49:38.544332+00:00",
   "mode_station": "attente_recharge_api",
-  "composantes_ajoutees": 0,
+  "composantes_ajoutees": 20,
   "n_alertes": 2,
   "n_avertissements": 2,
   "criteres": {
